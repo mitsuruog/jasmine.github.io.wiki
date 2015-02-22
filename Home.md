@@ -1,4 +1,4 @@
-# Maintenance of memorandum for mitsuruog
+# Maintenance of memorandum
 
 **build**
 
